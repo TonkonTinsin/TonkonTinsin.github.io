@@ -43,7 +43,6 @@ function ifHasCVV() {
 }
 //校验表单
 function validateForm() {
-    console.log("test");
     var regId = /^[0-9]{17}([0-9]|x|X)$/;
     var regCardNumber = /^([0-9]{16}|[0-9]{19})$/;
     var regCVV = /^[0-9]{3}$/;
