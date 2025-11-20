@@ -1,0 +1,193 @@
+.navbar {
+    top: 0;
+    position: -webkit-sticky;
+    position: sticky;
+}
+
+.navbar ul {
+    list-style-type: none;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.25));
+    backdrop-filter: blur(10px);
+}
+
+.navbar li {
+    float: left;
+}
+
+.navbar li a {
+    display: block;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    font-size: 100%;
+    padding: 25px 20px;
+}
+
+.navbar li a:hover {
+    text-shadow: 0px 0px 10px rgb(255, 255, 255);
+}
+
+body {
+    margin: 0;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.751)),
+        url(./image/background/bg.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: white;
+}
+
+h2 {
+    font-size: xx-large;
+}
+
+h3 {
+    font-size: xx-large;
+}
+
+.header {
+    margin-left: 10%;
+    margin-top: 5%;
+}
+
+.fade {
+    opacity: 1;
+    transition: opacity 1s;
+}
+
+.fade.hide {
+    opacity: 0;
+}
+
+.context {
+    max-width: 75%;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 100px;
+}
+
+.contextAbout {
+    border-style: solid;
+    border-radius: 20px;
+    padding: 10px 20px 10px 70px;
+}
+
+.contextSkill .skillList {
+    max-width: 75%;
+    width: 100%;
+    margin: 0 auto;
+    margin-top: 100px;
+}
+
+.contextSkill ul {
+    list-style-type: none;
+    column-count: 2;
+}
+
+.contextSkill ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: large;
+}
+
+.techStackList img {
+    width: 50px;
+    height: 50px;
+    z-index: -1;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.toolList img {
+    width: 50px;
+    height: 50px;
+    z-index: -1;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+.contextMedia ul {
+    max-width: 75%;
+    width: 100%;
+    margin: 0 auto;
+    list-style-type: none;
+    column-count: 2;
+    padding-left: 0px;
+}
+
+.contextMedia ul li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contextMedia ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+.mediaList img {
+    width: 50px;
+    height: 50px;
+    z-index: -1;
+    margin-right: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+}
+
+form[name="friendForm"] {
+    max-width: 500px;
+    margin: 50px auto;
+}
+
+form[name="friendForm"] input,
+form[name="friendForm"] select {
+    margin-bottom: 20px;
+    height: 35px;
+}
+
+form[name="friendForm"] input[name="personalId"] {
+    width: 350px;
+}
+
+form[name="friendForm"] input[name="cardNumber"] {
+    width: 367px;
+}
+
+form[name="friendForm"] input[type="checkBox"] {
+    height: 13px;
+}
+
+form[name="friendForm"] input[type="radio"] {
+    height: 13px;
+}
+
+form[name="friendForm"] button {
+    width: 200px;
+    height: 40px;
+    padding: 5px 5px;
+    text-align: center;
+    font-size: medium;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    border-radius: 5px;
+}
+
+.footer {
+    text-align: center;
+    color: white;
+    background-image: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.5), rgb(0, 0, 0));
+    height: 120px;
+    margin-top: 250px;
+}
